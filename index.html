@@ -1,0 +1,521 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CoffeeTech — O Café do Futuro</title>
+<meta name="description" content="Grãos selecionados nos melhores terroirs do mundo, preparados com precisão e tecnologia de ponta.">
+<link rel="stylesheet" href="index.css">
+</head>
+<body>
+<div class="bg-blobs" aria-hidden="true">
+    <div class="bg-blob bg-blob-1"></div>
+    <div class="bg-blob bg-blob-2"></div>
+    <div class="bg-blob bg-blob-3"></div>
+</div>
+
+<header>
+
+    <div class="logo">
+        <svg class="logo-icon" xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+            <path d="M10 22h36l-4 20H14L10 22Z" fill="#c9a84c" opacity="0.9"/>
+            <path d="M46 28h6a6 6 0 0 1 0 12h-6" stroke="#c9a84c" stroke-width="3" stroke-linecap="round" fill="none"/>
+            <rect x="6" y="44" width="44" height="4" rx="2" fill="#c9a84c" opacity="0.5"/>
+            <path d="M22 16 Q24 10 22 4" stroke="#e8c97a" stroke-width="2" stroke-linecap="round" fill="none" opacity="0.7"/>
+            <path d="M32 16 Q34 10 32 4" stroke="#e8c97a" stroke-width="2" stroke-linecap="round" fill="none" opacity="0.7"/>
+        </svg>
+        <span>CoffeeTech</span>
+    </div>
+
+    <nav id="nav-menu">
+        <a href="#">Home</a>
+        <a href="#produtos">Produtos</a>
+        <a href="#sobre">Sobre</a>
+        <a href="#depoimentos">Depoimentos</a>
+        <a href="#contato">Contato</a>
+    </nav>
+
+    <div class="header-actions">
+        <button class="cart" id="cart-toggle" type="button" aria-label="Abrir carrinho de compras" aria-expanded="false" aria-controls="cart-drawer">
+            <svg class="cart-icon" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/>
+                <line x1="3" y1="6" x2="21" y2="6"/>
+                <path d="M16 10a4 4 0 0 1-8 0"/>
+            </svg>
+            <span class="cart-label">Carrinho</span>
+            <span class="cart-badge" id="cart-count">0</span>
+        </button>
+
+        <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="nav-menu">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+    </div>
+
+</header>
+
+<section class="hero" id="top">
+    <canvas id="coffee-particles"></canvas>
+    <div class="hero-scan" aria-hidden="true"></div>
+
+    <div class="hero-content">
+        <span class="hero-eyebrow">Edição Limitada 2025</span>
+
+        <h1>O Café <em>do Futuro</em></h1>
+
+        <p>
+            Grãos selecionados nos melhores terroirs do mundo,<br>
+            preparados com precisão e tecnologia de ponta.
+        </p>
+
+        <button type="button" onclick="document.getElementById('produtos').scrollIntoView({behavior:'smooth'})">Explorar Agora</button>
+    </div>
+
+</section>
+
+<section class="products" id="produtos">
+
+
+    <svg class="products-deco products-deco-1" width="120" height="160" viewBox="0 0 120 160" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <ellipse cx="60" cy="80" rx="46" ry="70" stroke="#c9a84c" stroke-width="1.5"/>
+        <path d="M60 12 Q90 50 60 80 Q30 110 60 148" stroke="#c9a84c" stroke-width="1.2" stroke-linecap="round" fill="none"/>
+        <ellipse cx="60" cy="80" rx="30" ry="50" stroke="#c9a84c" stroke-width="0.7" opacity="0.4"/>
+    </svg>
+    <svg class="products-deco products-deco-2" width="90" height="120" viewBox="0 0 120 160" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <ellipse cx="60" cy="80" rx="46" ry="70" stroke="#c9a84c" stroke-width="1.5"/>
+        <path d="M60 12 Q90 50 60 80 Q30 110 60 148" stroke="#c9a84c" stroke-width="1.2" stroke-linecap="round" fill="none"/>
+    </svg>
+    <svg class="products-deco products-deco-3" width="60" height="80" viewBox="0 0 120 160" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <ellipse cx="60" cy="80" rx="46" ry="70" stroke="#c9a84c" stroke-width="2"/>
+        <path d="M60 12 Q90 50 60 80 Q30 110 60 148" stroke="#c9a84c" stroke-width="1.5" stroke-linecap="round" fill="none"/>
+    </svg>
+
+    <div class="products-header reveal">
+        <span class="products-eyebrow">Curadoria Exclusiva</span>
+        <h2>Nossos Cafés</h2>
+    </div>
+
+    <div class="grid">
+
+        <div class="card reveal" style="--card-bg:url('https://images.unsplash.com/photo-1510591509098-f4fdc6d0ff04?w=600&q=80')" data-name="Espresso Tech" data-price="9.90">
+            <div class="card-bg"></div>
+            <div class="card-tag">Clássico</div>
+            <h3>Espresso Tech</h3>
+            <p class="card-desc">Intenso e encorpado, extraído em 27 segundos perfeitos.</p>
+            <div class="card-price">R$ 9,90</div>
+            <button type="button" onclick="addToCart(this)">Adicionar ao Carrinho</button>
+        </div>
+
+        <div class="card reveal" data-delay="1" style="--card-bg:url('https://images.unsplash.com/photo-1534040385115-33dcb3acba5b?w=600&q=80')" data-name="Cyber Cappuccino" data-price="14.90">
+            <div class="card-bg"></div>
+            <div class="card-tag">Popular</div>
+            <h3>Cyber Cappuccino</h3>
+            <p class="card-desc">Espuma aveludada com blend especial de alta altitude.</p>
+            <div class="card-price">R$ 14,90</div>
+            <button type="button" onclick="addToCart(this)">Adicionar ao Carrinho</button>
+        </div>
+
+        <div class="card reveal" data-delay="2" style="--card-bg:url('https://images.unsplash.com/photo-1553962311-62f2471b159d?w=600&q=80')" data-name="AI Latte" data-price="18.90">
+            <div class="card-bg"></div>
+            <div class="card-tag">Signature</div>
+            <h3>AI Latte</h3>
+            <p class="card-desc">Criado por algoritmo: o equilíbrio perfeito entre notas.</p>
+            <div class="card-price">R$ 18,90</div>
+            <button type="button" onclick="addToCart(this)">Adicionar ao Carrinho</button>
+        </div>
+
+        <div class="card reveal" data-delay="3" style="--card-bg:url('https://images.unsplash.com/photo-1523942839745-7848c839b661?w=600&q=80')" data-name="Quantum Coffee" data-price="22.90">
+            <div class="card-bg"></div>
+            <div class="card-tag">Premium</div>
+            <h3>Quantum Coffee</h3>
+            <p class="card-desc">Blend raro de grãos geisha e bourbon do cerrado mineiro.</p>
+            <div class="card-price">R$ 22,90</div>
+            <button type="button" onclick="addToCart(this)">Adicionar ao Carrinho</button>
+        </div>
+
+        <div class="card reveal" data-delay="4" style="--card-bg:url('https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=600&q=80')" data-name="Cold Brew Neural" data-price="16.90">
+            <div class="card-bg"></div>
+            <div class="card-tag">Refrescante</div>
+            <h3>Cold Brew Neural</h3>
+            <p class="card-desc">Extração a frio por 18h — suave, concentrado e sem amargor.</p>
+            <div class="card-price">R$ 16,90</div>
+            <button type="button" onclick="addToCart(this)">Adicionar ao Carrinho</button>
+        </div>
+
+        <div class="card reveal" data-delay="1" style="--card-bg:url('https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=600&q=80')" data-name="Dark Matter Mocha" data-price="19.90">
+            <div class="card-bg"></div>
+            <div class="card-tag">Indulgente</div>
+            <h3>Dark Matter Mocha</h3>
+            <p class="card-desc">Espresso intenso com chocolate 70% cacau e leite vaporizado.</p>
+            <div class="card-price">R$ 19,90</div>
+            <button type="button" onclick="addToCart(this)">Adicionar ao Carrinho</button>
+        </div>
+
+        <div class="card reveal" data-delay="2" style="--card-bg:url('https://images.unsplash.com/photo-1486297678162-eb2a19b0a32d?w=600&q=80')" data-name="Nitro Boost" data-price="24.90">
+            <div class="card-bg"></div>
+            <div class="card-tag">Edição Especial</div>
+            <h3>Nitro Boost</h3>
+            <p class="card-desc">Cold brew infusionado com nitrogênio — cremoso e energizante.</p>
+            <div class="card-price">R$ 24,90</div>
+            <button type="button" onclick="addToCart(this)">Adicionar ao Carrinho</button>
+        </div>
+
+        <div class="card reveal" data-delay="3" style="--card-bg:url('https://images.unsplash.com/photo-1572119865084-43c285814d63?w=600&q=80')" data-name="Flat White Alpha" data-price="13.90">
+            <div class="card-bg"></div>
+            <div class="card-tag">Favorito</div>
+            <h3>Flat White Alpha</h3>
+            <p class="card-desc">Microespuma sedosa sobre double ristretto de origem única.</p>
+            <div class="card-price">R$ 13,90</div>
+            <button type="button" onclick="addToCart(this)">Adicionar ao Carrinho</button>
+        </div>
+
+    </div>
+
+</section>
+
+<section class="sobre" id="sobre">
+
+
+    <div class="sobre-ring sobre-ring-1" aria-hidden="true"></div>
+    <div class="sobre-ring sobre-ring-2" aria-hidden="true"></div>
+
+
+    <svg class="sobre-dots" width="180" height="180" viewBox="0 0 180 180" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <pattern id="dot-grid" x="0" y="0" width="18" height="18" patternUnits="userSpaceOnUse">
+            <circle cx="1.5" cy="1.5" r="1.5" fill="#c9a84c"/>
+        </pattern>
+        <rect width="180" height="180" fill="url(#dot-grid)"/>
+    </svg>
+
+    <div class="sobre-media reveal">
+        <img src="https://images.unsplash.com/photo-1645119743894-ad8b7c3fc252?w=800&q=80" alt="Espresso sendo extraído com precisão em uma máquina profissional">
+    </div>
+
+    <div class="sobre-text reveal" data-delay="1">
+        <span class="products-eyebrow">Nossa Origem</span>
+        <h2>Onde a tradição encontra <em>a precisão</em></h2>
+        <p>
+            A CoffeeTech nasceu do encontro entre cafeicultores que dominam o ofício há gerações
+            e engenheiros obcecados por consistência. Cada lote é selecionado em fazendas
+            parceiras, torrado em pequenas bateladas e monitorado por sensores que registram
+            temperatura, tempo e curva de torra em tempo real.
+        </p>
+        <p>
+            O resultado é um café que nunca varia: a mesma xícara perfeita, do primeiro
+            ao último grão do lote — onde quer que você esteja.
+        </p>
+
+        <div class="sobre-stats">
+            <div class="sobre-stat">
+                <strong>12</strong>
+                <span>Origens Selecionadas</span>
+            </div>
+            <div class="sobre-stat">
+                <strong>27s</strong>
+                <span>Extração Ideal</span>
+            </div>
+            <div class="sobre-stat">
+                <strong>98%</strong>
+                <span>Satisfação</span>
+            </div>
+        </div>
+    </div>
+
+</section>
+
+<!-- ── DEPOIMENTOS ──────────────────────────────────────────── -->
+<section class="depoimentos" id="depoimentos">
+
+    <svg class="depo-deco" width="200" height="200" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <circle cx="100" cy="100" r="90" stroke="#c9a84c" stroke-width="1" opacity="0.3"/>
+        <circle cx="100" cy="100" r="60" stroke="#c9a84c" stroke-width="0.6" opacity="0.2"/>
+        <circle cx="100" cy="100" r="30" stroke="#c9a84c" stroke-width="0.4" opacity="0.15"/>
+    </svg>
+
+    <div class="depo-header reveal">
+        <span class="products-eyebrow">Quem Já Provou</span>
+        <h2>O que nossos clientes <em>dizem</em></h2>
+    </div>
+
+    <div class="depo-carousel" aria-label="Depoimentos de clientes">
+        <button class="depo-nav depo-prev" aria-label="Depoimento anterior">
+            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><polyline points="15 18 9 12 15 6"/></svg>
+        </button>
+
+        <div class="depo-track-wrap">
+            <div class="depo-track">
+
+                <div class="depo-card">
+                    <div class="depo-quote-mark" aria-hidden="true">"</div>
+                    <p class="depo-text">O AI Latte mudou completamente minha rotina matinal. Nunca imaginei que um café poderia ser tão equilibrado — é como se tivessem calculado exatamente o que meu paladar precisava.</p>
+                    <div class="depo-author">
+                        <div class="depo-avatar">MF</div>
+                        <div>
+                            <strong>Marina Fonseca</strong>
+                            <span>Designer de Produto, São Paulo</span>
+                        </div>
+                    </div>
+                    <div class="depo-stars" aria-label="5 estrelas">★★★★★</div>
+                </div>
+
+                <div class="depo-card">
+                    <div class="depo-quote-mark" aria-hidden="true">"</div>
+                    <p class="depo-text">Provei o Quantum Coffee numa degustação e simplesmente não consegui mais voltar para café comum. A complexidade de sabor dos grãos do cerrado mineiro é impressionante.</p>
+                    <div class="depo-author">
+                        <div class="depo-avatar">RC</div>
+                        <div>
+                            <strong>Rafael Carvalho</strong>
+                            <span>Engenheiro de Software, BH</span>
+                        </div>
+                    </div>
+                    <div class="depo-stars" aria-label="5 estrelas">★★★★★</div>
+                </div>
+
+                <div class="depo-card">
+                    <div class="depo-quote-mark" aria-hidden="true">"</div>
+                    <p class="depo-text">O Espresso Tech é exatamente o que eu procurava: intenso, encorpado e sem nenhuma acidez indesejada. Virou meu ritual antes de qualquer reunião importante. Simplesmente impecável.</p>
+                    <div class="depo-author">
+                        <div class="depo-avatar">JP</div>
+                        <div>
+                            <strong>João Paulo Ribeiro</strong>
+                            <span>Gerente Comercial, Porto Alegre</span>
+                        </div>
+                    </div>
+                    <div class="depo-stars" aria-label="5 estrelas">★★★★★</div>
+                </div>
+
+                <div class="depo-card">
+                    <div class="depo-quote-mark" aria-hidden="true">"</div>
+                    <p class="depo-text">Presenteei meu marido com o Flat White Alpha e ele simplesmente não consegue mais tomar café em outro lugar. A microespuma é absurdamente sedosa. A CoffeeTech elevou o padrão de vez.</p>
+                    <div class="depo-author">
+                        <div class="depo-avatar">CB</div>
+                        <div>
+                            <strong>Camila Braga</strong>
+                            <span>Nutricionista, Brasília</span>
+                        </div>
+                    </div>
+                    <div class="depo-stars" aria-label="5 estrelas">★★★★★</div>
+                </div>
+
+                <div class="depo-card">
+                    <div class="depo-quote-mark" aria-hidden="true">"</div>
+                    <p class="depo-text">O Cyber Cappuccino me conquistou na primeira xícara. A espuma aveludada com o blend de alta altitude cria uma harmonia que não encontrei em nenhuma outra cafeteria. Recomendo sem hesitar.</p>
+                    <div class="depo-author">
+                        <div class="depo-avatar">TO</div>
+                        <div>
+                            <strong>Thiago Oliveira</strong>
+                            <span>Professor Universitário, Recife</span>
+                        </div>
+                    </div>
+                    <div class="depo-stars" aria-label="5 estrelas">★★★★★</div>
+                </div>
+
+            </div>
+        </div>
+
+        <button class="depo-nav depo-next" aria-label="Próximo depoimento">
+            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><polyline points="9 18 15 12 9 6"/></svg>
+        </button>
+    </div>
+
+    <div class="depo-dots" role="tablist" aria-label="Navegação de depoimentos"></div>
+
+</section>
+
+<!-- ── FAQ ──────────────────────────────────────────────────── -->
+<section class="faq" id="faq">
+    <div class="faq-inner">
+        <div class="faq-header reveal">
+            <span class="products-eyebrow">Dúvidas Frequentes</span>
+            <h2>Tudo o que você precisa <em>saber</em></h2>
+        </div>
+
+        <div class="faq-list reveal" data-delay="1">
+
+            <details class="faq-item">
+                <summary>
+                    <span>De onde vêm os grãos utilizados?</span>
+                    <svg class="faq-chevron" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><polyline points="6 9 12 15 18 9"/></svg>
+                </summary>
+                <div class="faq-answer">
+                    <p>Trabalhamos com fazendas parceiras em 12 origens selecionadas, incluindo o Cerrado Mineiro, a Chapada Diamantina, a Etiópia (região de Yirgacheffe) e a Colômbia (Huila). Cada lote é rastreável da fazenda à sua xícara.</p>
+                </div>
+            </details>
+
+            <details class="faq-item">
+                <summary>
+                    <span>Como funciona a tecnologia de torra da CoffeeTech?</span>
+                    <svg class="faq-chevron" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><polyline points="6 9 12 15 18 9"/></svg>
+                </summary>
+                <div class="faq-answer">
+                    <p>Nosso processo utiliza sensores de temperatura em tempo real e algoritmos de controle que ajustam automaticamente a curva de torra para cada lote. O resultado é consistência absoluta: cada batelada reproduz exatamente o perfil de sabor desenvolvido pelos nossos Q-Graders.</p>
+                </div>
+            </details>
+
+            <details class="faq-item">
+                <summary>
+                    <span>Posso agendar uma degustação presencial?</span>
+                    <svg class="faq-chevron" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><polyline points="6 9 12 15 18 9"/></svg>
+                </summary>
+                <div class="faq-answer">
+                    <p>Sim! Oferecemos sessões de cupping toda terça e quinta às 10h em nosso espaço na Av. Afonso Pena. As vagas são limitadas — entre em contato pelo formulário abaixo ou por telefone para reservar o seu lugar.</p>
+                </div>
+            </details>
+
+            <details class="faq-item">
+                <summary>
+                    <span>Os produtos têm entrega para todo o Brasil?</span>
+                    <svg class="faq-chevron" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><polyline points="6 9 12 15 18 9"/></svg>
+                </summary>
+                <div class="faq-answer">
+                    <p>O checkout online estará disponível em breve. Enquanto isso, atendemos presencialmente na loja em Belo Horizonte. Para encomendas especiais e empresas, entre em contato diretamente e nossa equipe encontra a melhor solução para você.</p>
+                </div>
+            </details>
+
+            <details class="faq-item">
+                <summary>
+                    <span>Qual o prazo de validade e como devo armazenar o café?</span>
+                    <svg class="faq-chevron" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><polyline points="6 9 12 15 18 9"/></svg>
+                </summary>
+                <div class="faq-answer">
+                    <p>Recomendamos consumir em até 30 dias após a abertura para máxima frescor. Armazene em recipiente hermético, longe de luz, calor e umidade. Nossos grãos são embalados com válvula desgaseificadora para preservar os aromas.</p>
+                </div>
+            </details>
+
+        </div>
+    </div>
+</section>
+
+<!-- ── NEWSLETTER ────────────────────────────────────────────── -->
+<section class="newsletter">
+    <div class="newsletter-inner reveal">
+        <div class="newsletter-icon" aria-hidden="true">
+            <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#c9a84c" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                <polyline points="22,6 12,13 2,6"/>
+            </svg>
+        </div>
+        <div class="newsletter-text">
+            <h3>Novidades que chegam quentes</h3>
+            <p>Seja o primeiro a saber sobre novos blends, edições limitadas e eventos exclusivos.</p>
+        </div>
+        <form class="newsletter-form" id="newsletter-form">
+            <input type="email" placeholder="seu@email.com" aria-label="Seu e-mail" required>
+            <button type="submit">Inscrever</button>
+        </form>
+        <p class="newsletter-note" id="newsletter-note" role="status"></p>
+    </div>
+</section>
+
+<section class="contato" id="contato">
+
+   
+    <svg class="contato-deco contato-deco-lines" width="300" height="300" viewBox="0 0 300 300" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <line x1="300" y1="0" x2="0" y2="300" stroke="#c9a84c" stroke-width="1"/>
+        <line x1="300" y1="40" x2="40" y2="300" stroke="#c9a84c" stroke-width="0.6"/>
+        <line x1="300" y1="80" x2="80" y2="300" stroke="#c9a84c" stroke-width="0.4"/>
+        <line x1="300" y1="120" x2="120" y2="300" stroke="#c9a84c" stroke-width="0.3"/>
+        <line x1="300" y1="160" x2="160" y2="300" stroke="#c9a84c" stroke-width="0.2"/>
+    </svg>
+
+
+    <svg class="contato-deco contato-deco-arc" width="300" height="160" viewBox="0 0 300 160" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <path d="M0 160 Q150 0 300 160" stroke="#c9a84c" stroke-width="1" fill="none"/>
+        <path d="M30 160 Q150 20 270 160" stroke="#c9a84c" stroke-width="0.6" fill="none"/>
+        <path d="M60 160 Q150 40 240 160" stroke="#c9a84c" stroke-width="0.4" fill="none"/>
+    </svg>
+
+    <div class="contato-info reveal">
+        <span class="products-eyebrow">Fale Conosco</span>
+        <h2>Visite nosso <em>espaço</em></h2>
+        <p>
+            Tem dúvidas sobre nossos blends, quer agendar uma degustação ou propor uma
+            parceria? Nossa equipe responde em até 1 dia útil.
+        </p>
+
+        <div class="contato-detail">
+            <div class="contato-detail-item">
+                <span>Endereço</span>
+                <p>Av. Afonso Pena, 1500 — Belo Horizonte, MG</p>
+            </div>
+            <div class="contato-detail-item">
+                <span>E-mail</span>
+                <a href="mailto:contato@coffeetech.com.br">contato@coffeetech.com.br</a>
+            </div>
+            <div class="contato-detail-item">
+                <span>Telefone</span>
+                <a href="tel:+5531999999999">(31) 99999-9999</a>
+            </div>
+            <div class="contato-detail-item">
+                <span>Horário</span>
+                <p>Terça a domingo, das 8h às 19h</p>
+            </div>
+        </div>
+    </div>
+
+    <form class="contato-form reveal" data-delay="1" id="contact-form">
+        <div class="form-row">
+            <div class="form-field">
+                <label for="contact-name">Nome</label>
+                <input type="text" id="contact-name" name="name" placeholder="Seu nome" required>
+            </div>
+            <div class="form-field">
+                <label for="contact-email">E-mail</label>
+                <input type="email" id="contact-email" name="email" placeholder="seu@email.com" required>
+            </div>
+        </div>
+
+        <div class="form-field">
+            <label for="contact-message">Mensagem</label>
+            <textarea id="contact-message" name="message" rows="5" placeholder="Como podemos ajudar?" required></textarea>
+        </div>
+
+        <button type="submit">Enviar Mensagem</button>
+        <p class="form-note" id="form-note" role="status"></p>
+    </form>
+
+</section>
+
+<footer>
+    <div class="footer-logo">CoffeeTech</div>
+
+    <div class="footer-links">
+        <a href="#">Home</a>
+        <a href="#produtos">Produtos</a>
+        <a href="#sobre">Sobre</a>
+        <a href="#depoimentos">Depoimentos</a>
+        <a href="#faq">FAQ</a>
+        <a href="#contato">Contato</a>
+    </div>
+
+    <div class="footer-copy">© 2025 CoffeeTech. Todos os direitos reservados.</div>
+</footer>
+
+
+<div class="cart-overlay" id="cart-overlay"></div>
+
+<aside class="cart-drawer" id="cart-drawer" aria-hidden="true" aria-label="Carrinho de compras">
+    <div class="cart-drawer-header">
+        <h2>Seu Carrinho <span class="cart-header-count" id="cart-header-count"></span></h2>
+        <button class="cart-close" id="cart-close" type="button" aria-label="Fechar carrinho">
+            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+        </button>
+    </div>
+
+    <div class="cart-items" id="cart-items">
+        <p class="cart-empty" id="cart-empty">Seu carrinho está vazio.<br>Adicione um café para começar.</p>
+    </div>
+
+    <div class="cart-drawer-footer">
+        <div class="cart-total">
+            <span>Total</span>
+            <strong id="cart-total-value">R$ 0,00</strong>
+        </div>
+        <button class="cart-checkout" id="cart-checkout" type="button" disabled><span>Finalizar Compra</span></button>
+    </div>
+</aside>
+
+<script src="index.js"></script>
+</body>
+</html>
